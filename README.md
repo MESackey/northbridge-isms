@@ -28,7 +28,7 @@ UK GDPR / DPA 2018 · NHS DSPT · Cyber Essentials Plus · SOC 2 Trust Services 
 - [x] Week  2 · GRC-002 · Asset inventory for the auditor 
 - [x] Week  3 · GRC-003 · Where is our care data? 
 - [x] Week  4 · GRC-004 · ISMS scope and what we must comply with 
-- [x] Week 5 · Customer assurance (Eastmere questionnaire)
+- [x] Week 5 · Eastmere security questionnaire (closed Thu 26 Nov, on time)
 - [ ] Week  6 · GRC-006 · Rebuild the risk register · due Sat 5 Dec 12:00
 - [ ] Week  7 · GRC-007 · New supplier: Rotamind · due Sat 12 Dec 12:00
 - [ ] Week  8 · GRC-008 · Exception request: AI note-taker for Sales · due Thu 17 Dec 21:00 (+ Month-2 report Sat 19 Dec 12:00)

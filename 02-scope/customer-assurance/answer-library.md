@@ -3,8 +3,8 @@ Owner: Head of Security and Compliance · Approved answers only (Confidence: Con
 
 | Topic | Approved answer | Evidence | Approved by | Review by |
 | --- | --- | --- | --- | --- |
-| Cyber Essentials Plus | Yes. We have been certified to Cyber Essentials Plus since March 2026. A copy of the certificate is available on request. | CE+ certificate issued 12 Mar 2026 | Priya Raman (pending, 28 Nov) | 12 Feb 2027 (one month before expiry) |
-| NHS DSPT | Yes. Our published DSPT status for 2025–26 is Standards Met, published on 26 June 2026. | Public DSPT status 2025–26 (Standards Met, published 26 Jun 2026) | Priya Raman (pending, 28 Nov) | 31 May 2027 (one month before the 30 Jun 2027 annual DSPT submission deadline) |
+| Cyber Essentials Plus | Yes. We have been certified to Cyber Essentials Plus since March 2026. A copy of the certificate is available on request. | CE+ certificate issued 12 Mar 2026 | Priya Raman, 26 Nov | 12 Feb 2027 (one month before expiry) |
+| NHS DSPT | Yes. Our published DSPT status for 2025–26 is Standards Met, published on 26 June 2026. | Public DSPT status 2025–26 (Standards Met, published 26 Jun 2026) | Priya Raman, 26 Nov | 31 May 2027 (one month before the 30 Jun 2027 annual DSPT submission deadline) |
 
 ## Not yet approved
 Partial or Gap in the Eastmere questionnaire (28 Nov 2026). Add when evidence is complete:
