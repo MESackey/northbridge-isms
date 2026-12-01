@@ -1,0 +1,76 @@
+# Risk owner agreement requests · GRC-006
+Sent by: Junior GRC Analyst · Date: Tue 1 Dec 2026 · Response requested by: Thu 3 Dec 2026
+
+## To: David Lin (CTO) · Tue 1 Dec 2026
+**Subject:** Risk ownership: 5 risks for the new register
+
+Hi David,
+
+Priya has asked me to rebuild our risk register for the January board. I'm proposing you as owner of the risks below, because they sit in AWS, platform infrastructure, and engineering.
+
+Owning a risk means you decide how we treat it, you're accountable for the actions (Leo or Tom may deliver them), and you review it quarterly. It doesn't mean fixing it yourself.
+
+- R-01: Production database and backups not encrypted at rest (C-12)
+- R-04: Legacy `ci-deploy` IAM access key 412 days old without rotation or MFA (C-16)
+- R-05: Unencrypted internal HTTP traffic between load balancer and application containers (C-17)
+- R-06: No business continuity or written disaster recovery plan, no planned restore test, and single-region hosting (C-22)
+- R-08: Inconsistent remediation of critical/high container vulnerabilities and no formal patch SLA (C-23)
+
+Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
+
+**Reply:** (pending)
+
+---
+
+## To: Grace Whitfield (Head of Legal and DPO) · Tue 1 Dec 2026
+**Subject:** Risk ownership: 2 privacy & sub-processor risks for the new register
+
+Hi Grace,
+
+Priya has asked me to rebuild our risk register for the January board. I'm proposing you as owner of the two risks below, because they sit under UK GDPR governance, DPIAs, and sub-processor authorisations.
+
+Owning a risk means you decide how we treat it, you're accountable for the actions, and you review it quarterly.
+
+- R-02: Carer GPS check-in and visit tracking operating without a completed DPIA (C-13)
+- R-03: Missing documented agency sub-processor authorisations for Zendesk and SignalPost (C-14)
+
+Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
+
+**Reply:** (pending)
+
+---
+
+## To: Priya Raman (Head of Security and Compliance) · Tue 1 Dec 2026
+**Subject:** Risk ownership: 3 security governance & monitoring risks for the new register
+
+Hi Priya,
+
+As part of rebuilding the risk register for the January board, I'm proposing you as owner of the three risks below, because they cover assurance testing, security monitoring, and AI governance policy.
+
+Owning a risk means you decide how we treat it, you're accountable for the actions, and you review it quarterly.
+
+- R-07: Overdue annual penetration test and 3 open medium findings from Feb 2025 (C-15)
+- R-09: Unmanaged use of free ChatGPT on company laptops without an AI policy (C-24)
+- R-10: Missing AWS CloudTrail audit logging in production (C-01)
+
+Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before they go into the final board pack.
+
+**Reply:** (pending)
+
+---
+
+## To: Kwame Boateng (IT Manager) · Tue 1 Dec 2026
+**Subject:** Risk ownership: 2 identity & vetting risks for the new register
+
+Hi Kwame,
+
+Priya has asked me to rebuild our risk register for the January board. I'm proposing you as owner of the two risks below, because they cover staff vetting and leaver access revocation across IT systems.
+
+Owning a risk means you decide how we treat it, you're accountable for the actions (with HR or Engineering support where needed), and you review it quarterly.
+
+- R-11: Engineers with production access do not undergo pre-employment DBS checks (C-20)
+- R-12: Leaver access revocation outside Microsoft 365 lacks a formal checklist or removal record (C-21)
+
+Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
+
+**Reply:** (pending)
