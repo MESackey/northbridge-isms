@@ -1,5 +1,5 @@
 # Risk owner agreement requests · GRC-006
-Sent by: Junior GRC Analyst · Date: Tue 1 Dec 2026 · Response requested by: Thu 3 Dec 2026
+Sent by: Junior GRC Analyst · Date: Tue 1 Dec 2026 (updated Wed 2 Dec 2026) · Response requested by: Thu 3 Dec 2026
 
 ## To: David Lin (CTO) · Tue 1 Dec 2026
 **Subject:** Risk ownership: 5 risks for the new register
@@ -11,12 +11,22 @@ Priya has asked me to rebuild our risk register for the January board. I'm propo
 Owning a risk means you decide how we treat it, you're accountable for the actions (Leo or Tom may deliver them), and you review it quarterly. It doesn't mean fixing it yourself.
 
 - R-01: Production database and backups not encrypted at rest (C-12)
-- R-04: Legacy `ci-deploy` IAM access key 412 days old without rotation or MFA (C-16)
+- R-04: Legacy `ci-deploy` IAM access key 412 days old and never rotated (C-16)
 - R-05: Unencrypted internal HTTP traffic between load balancer and application containers (C-17)
 - R-06: No business continuity or written disaster recovery plan, no planned restore test, and single-region hosting (C-22)
 - R-08: Inconsistent remediation of critical/high container vulnerabilities and no formal patch SLA (C-23)
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
+
+### Update · Wed 2 Dec 2026
+Hi David,
+
+Following review with Kwame and Priya today, I am also proposing you as owner of two additional risks that sit under Engineering and AWS:
+
+- R-11: Engineers with production access do not undergo pre-employment DBS checks (C-20 — redirected by Kwame and Priya as production access and engineering vetting decisions sit with the CTO)
+- R-13: Service-user names written into CarePath CloudWatch application logs (C-07 — AWS CloudWatch logging)
+
+Please include R-11 and R-13 in your reply by **Thu 3 Dec**.
 
 **Reply:** (pending)
 
@@ -36,7 +46,7 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
 
-**Reply:** (pending)
+**Reply:** Wed 2 Dec · Agreed R-02 and R-03. Noted correction on R-02: GPS tracking affects about 9,800 carers (not service users). Confirmed sub-processor notices for R-03 go to agencies by 4 Dec.
 
 ---
 
@@ -55,7 +65,7 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before they go into the final board pack.
 
-**Reply:** (pending)
+**Reply:** Wed 2 Dec · Agreed R-07 and R-09. Agreed R-10 in principle, subject to confirming production CloudTrail status with Leo before scoring.
 
 ---
 
@@ -72,5 +82,16 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 - R-12: Leaver access revocation outside Microsoft 365 lacks a formal checklist or removal record (C-21)
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
+
+**Reply:** Wed 2 Dec · Agreed R-12. Declined R-11 (vetting decisions and engineers sit with the CTO); suggested David Lin.
+
+---
+
+## To: Leo Park (Platform Engineering Lead) · Wed 2 Dec 2026
+**Subject:** Production CloudTrail check for risk register (R-10 / C-01)
+
+Hi Leo,
+
+Does the production AWS account have a CloudTrail trail logging all regions? A screenshot of CloudTrail → Trails (names only, no IDs) would do. Could you confirm by **Thu 3 Dec** so I know whether to include R-10 in the register?
 
 **Reply:** (pending)
