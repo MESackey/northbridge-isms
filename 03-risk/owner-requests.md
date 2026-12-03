@@ -1,5 +1,5 @@
 # Risk owner agreement requests · GRC-006
-Sent by: Junior GRC Analyst · Date: Tue 1 Dec 2026 (updated Wed 2 Dec 2026) · Response requested by: Thu 3 Dec 2026
+Sent by: Junior GRC Analyst · Date: Tue 1 Dec 2026 · Response requested by: Thu 3 Dec 2026
 
 ## To: David Lin (CTO) · Tue 1 Dec 2026
 **Subject:** Risk ownership: 5 risks for the new register
@@ -18,7 +18,7 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
 
-### Update · Wed 2 Dec 2026
+### Update · Tue 1 Dec 2026
 Hi David,
 
 Following review with Kwame and Priya today, I am also proposing you as owner of two additional risks that sit under Engineering and AWS:
@@ -46,7 +46,7 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
 
-**Reply:** Wed 2 Dec · Agreed R-02 and R-03. Noted correction on R-02: GPS tracking affects about 9,800 carers (not service users). Confirmed sub-processor notices for R-03 go to agencies by 4 Dec.
+**Reply:** Tue 1 Dec · Agreed R-02 and R-03. Noted correction on R-02: GPS tracking affects about 9,800 carers (not service users). Confirmed sub-processor notices for R-03 go to agencies by 4 Dec.
 
 ---
 
@@ -65,7 +65,7 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before they go into the final board pack.
 
-**Reply:** Wed 2 Dec · Agreed R-07 and R-09. Agreed R-10 in principle, subject to confirming production CloudTrail status with Leo before scoring.
+**Reply:** Tue 1 Dec · Agreed R-07 and R-09. Agreed R-10 in principle, subject to confirming production CloudTrail status with Leo before scoring.
 
 ---
 
@@ -83,15 +83,15 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
 
-**Reply:** Wed 2 Dec · Agreed R-12. Declined R-11 (vetting decisions and engineers sit with the CTO); suggested David Lin.
+**Reply:** Tue 1 Dec · Agreed R-12. Declined R-11 (vetting decisions and engineers sit with the CTO); suggested David Lin.
 
 ---
 
-## To: Leo Park (Platform Engineering Lead) · Wed 2 Dec 2026
+## To: Leo Park (Platform Engineering Lead) · Tue 1 Dec 2026
 **Subject:** Production CloudTrail check for risk register (R-10 / C-01)
 
 Hi Leo,
 
 Does the production AWS account have a CloudTrail trail logging all regions? A screenshot of CloudTrail → Trails (names only, no IDs) would do. Could you confirm by **Thu 3 Dec** so I know whether to include R-10 in the register?
 
-**Reply:** (pending)
+**Reply:** Tue 1 Dec · Confirmed production has a trail (`carepath-audit`) logging management events in all regions to an S3 bucket, but S3 data events are off (cannot see who read DBS scans or care-plan PDFs), log file validation is off, nobody reviews or alerts on logs, and GuardDuty is off.

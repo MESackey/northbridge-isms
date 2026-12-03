@@ -55,7 +55,7 @@ In practice, any risk affecting the confidentiality of care data or the risk of 
 
 ## 8. Treatment options
 - **Mitigate:** Reduce likelihood or impact by implementing or strengthening technical, procedural, or contractual controls (for example, encrypting CarePath's production RDS database and backups under R-01).
-- **Transfer:** Share or shift financial or operational impact to a third party through contracts or insurance (for example, maintaining cyber liability insurance or binding sub-processor data-protection clauses).
+- **Transfer:** Share or shift financial or operational impact to a third party through contracts or insurance (for example, buying cyber insurance or binding sub-processor data-protection clauses).
 - **Avoid:** Eliminate the risk by stopping the activity or removing the vulnerable component (for example, retiring an unused legacy IAM user or banning unapproved AI tools for work data).
 - **Accept:** Retain the risk without further treatment where residual risk is within appetite or remediation is disproportionate, subject to formal sign-off by the authority level in Section 9 (for example, formally accepting a Low residual risk after control implementation).
 
