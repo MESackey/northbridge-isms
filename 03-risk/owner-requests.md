@@ -28,7 +28,7 @@ Following review with Kwame and Priya today, I am also proposing you as owner of
 
 Please include R-11 and R-13 in your reply by **Thu 3 Dec**.
 
-**Reply:** (pending)
+**Reply:** Wed 2 Dec · Agreed R-01, R-04, R-05, R-06, R-08, and R-11. Disputed R-13 score ("the log-lines-with-names risk is Low at most. Nobody reads CloudWatch. I'll own it if it's scored sensibly.").
 
 ---
 
@@ -95,3 +95,14 @@ Hi Leo,
 Does the production AWS account have a CloudTrail trail logging all regions? A screenshot of CloudTrail → Trails (names only, no IDs) would do. Could you confirm by **Thu 3 Dec** so I know whether to include R-10 in the register?
 
 **Reply:** Tue 1 Dec · Confirmed production has a trail (`carepath-audit`) logging management events in all regions to an S3 bucket, but S3 data events are off (cannot see who read DBS scans or care-plan PDFs), log file validation is off, nobody reviews or alerts on logs, and GuardDuty is off.
+
+---
+
+## To: Leo Park (Platform Engineering Lead) · Thu 3 Dec 2026
+**Subject:** Quick factual check for R-13 (CloudWatch log access and usage)
+
+Hi Leo,
+
+Quick factual check for R-13: roughly how many people can read the CarePath CloudWatch log groups, and how often do engineers look at those logs when troubleshooting?
+
+**Reply:** (pending)

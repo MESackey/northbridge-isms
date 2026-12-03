@@ -68,7 +68,7 @@ In practice, any risk affecting the confidentiality of care data or the risk of 
 | Critical | Board only | 3 months, with a mitigation plan |
 
 ## 10. Review
-The risk register is submitted to the security steering group for formal review every quarter, starting in January 2027. Risk owners review their assigned risks, action progress, and residual scores at each quarterly cycle (and sooner if a major incident, audit finding, or architectural change occurs).
+The risk register is submitted to the security steering group for formal review every quarter, starting in January 2027. Risk owners review their assigned risks, action progress, and residual scores at each quarterly cycle (and sooner if a major incident, audit finding, or architectural change occurs). When a risk owner disputes a proposed score, both views and the underlying evidence are recorded in the ticket or register notes. Scores are determined strictly against the rule sentences in Sections 4 and 5 rather than organisational seniority, and factual claims (such as system usage or control status) are verified before re-scoring. If a disagreement remains unresolved after reviewing the evidence, the Head of Security and Compliance decides the score, and the risk owner may escalate or seek formal risk acceptance under Section 9.
 
 ## 11. Worked examples
 (Added after scoring, in Step 5.) 
