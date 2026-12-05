@@ -43,6 +43,11 @@ Will you agree to own R-13 at Medium (8)? If we still disagree, Priya will decid
 
 **Reply:** (pending)
 
+### Treatment plan date · Sat 5 Dec 2026
+Hi David,
+
+Could you give me a target date for the actions on R-08 before 2 Jan? Our methodology requires a treatment plan within 30 days for High risks (R-06 already has your 30 Jun 2027 target).
+
 ---
 
 ## To: Grace Whitfield (Head of Legal and DPO) · Tue 1 Dec 2026
@@ -60,6 +65,11 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
 
 **Reply:** Tue 1 Dec · Agreed R-02 and R-03. Noted correction on R-02: GPS tracking affects about 9,800 carers (not service users). Confirmed sub-processor notices for R-03 go to agencies by 4 Dec.
+
+### Treatment plan dates · Sat 5 Dec 2026
+Hi Grace,
+
+Could you give me a target date for the actions on R-02 and R-03 before 2 Jan? Our methodology requires a treatment plan within 30 days for High risks.
 
 ---
 
@@ -79,6 +89,11 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before they go into the final board pack.
 
 **Reply:** Tue 1 Dec · Agreed R-07 and R-09. Agreed R-10 in principle, subject to confirming production CloudTrail status with Leo before scoring.
+
+### Treatment plan dates · Sat 5 Dec 2026
+Hi Priya,
+
+Could you give me a target date for the actions on R-07, R-09, and R-10 before 2 Jan? Our methodology requires a treatment plan within 30 days for High risks.
 
 ---
 

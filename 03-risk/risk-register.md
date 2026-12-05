@@ -2,7 +2,7 @@
 Prepared by: Junior GRC Analyst · Date: Sat 5 Dec 2026 · Method: [methodology.md](methodology.md) · Data: [risk-register.csv](risk-register.csv)
 
 **13 risks:** 2 Critical · 7 High · 4 Medium · 0 Low. All 13 have an agreed owner.
-**Above appetite today:** 9 risks touching care data or missed care score above 9. After planned actions, 0 remain above 9.
+**Above appetite today:** 8 risks touching care data confidentiality or missed care score above 9: R-01, R-04, R-03, R-06, R-07, R-08, R-10, and R-09 (R-02 is not counted because it concerns carers' GPS check-in/visit location data rather than service-user care data or missed care; if counted under personal-data privacy, the total is 9). After planned actions, 0 remain above 9.
 
 | # | ID | Risk (short title) | Owner | L × I = Score | Rating | Treatment | Residual | Action due |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

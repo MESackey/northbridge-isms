@@ -1,5 +1,5 @@
 # Risk management methodology · Northbridge Health Ltd
-Version 0.1 · Draft for approval by Priya Raman · Scales and appetite from the board-approved draft (May 2026) · Applies to the ISMS scope v1.0
+Version 1.0 · Approved by Priya Raman, 5 Dec 2026
 
 ## 1. Purpose
 This methodology establishes consistent, repeatable rules for identifying, scoring, treating, and reviewing information security risks across Northbridge Health Ltd's ISMS scope so that any two reviewers reach the same score from the same evidence. It ensures the board and executive leadership can rely on the risk register when prioritising remediation and approving risk acceptance.
