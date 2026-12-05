@@ -96,6 +96,8 @@ Owning a risk means you decide how we treat it, you're accountable for the actio
 
 Could you reply by **Thu 3 Dec** to agree, or tell me who should own them instead? You'll see the scores before Priya does.
 
+**Reply:** Sat 5 Dec · Agreed to own R-13 at Medium (8), with redacting names from CloudWatch logs targeted for **31 Mar 2027** (Leo Park, Q1 list). Also confirmed R-04 target date: Leo will replace the `ci-deploy` key with short-lived role credentials by **18 Dec 2026**.
+
 **Reply:** Tue 1 Dec · Agreed R-12. Declined R-11 (vetting decisions and engineers sit with the CTO); suggested David Lin.
 
 ---

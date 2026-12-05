@@ -1,4 +1,5 @@
 # Draft risk statements · GRC-006
+Superseded by risk-register.csv (Sat 5 Dec 2026).
 Prepared by: Junior GRC Analyst · Date: Tue 1 Dec 2026
 
 | R-ID | Source | Risk statement | Proposed owner |

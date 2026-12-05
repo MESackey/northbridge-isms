@@ -71,4 +71,21 @@ In practice, any risk affecting the confidentiality of care data or the risk of 
 The risk register is submitted to the security steering group for formal review every quarter, starting in January 2027. Risk owners review their assigned risks, action progress, and residual scores at each quarterly cycle (and sooner if a major incident, audit finding, or architectural change occurs). When a risk owner disputes a proposed score, both views and the underlying evidence are recorded in the ticket or register notes. Scores are determined strictly against the rule sentences in Sections 4 and 5 rather than organisational seniority, and factual claims (such as system usage or control status) are verified before re-scoring. If a disagreement remains unresolved after reviewing the evidence, the Head of Security and Compliance decides the score, and the risk owner may escalate or seek formal risk acceptance under Section 9.
 
 ## 11. Worked examples
-(Added after scoring, in Step 5.) 
+
+### Example 1 · R-01: why Likelihood is 3, not 4
+**Scenario:** an attacker with stolen engineer credentials, or a careless insider, copies a database snapshot outside the account and reads it.
+**Likelihood 3, not 4.** Rule 4 says "Known weakness", and the missing encryption *is* known. But exploiting it needs a second failure first: someone must get into AWS, past MFA. Rule 3, "our controls are partial", matches better. **Lesson:** a known weakness is not the same as a likely event. Score how likely the event is.
+**Impact 5.** One snapshot is the whole database: more than 10,000 health records ("Over 10,000 records"), plus "ICO enforcement".
+**Score:** 3 × 5 = 15, Critical.
+
+### Example 2 · R-06: why Impact is 4, not 5
+**Scenario:** an extended AWS eu-west-2 outage or severe database failure takes CarePath offline for 1–3 days, preventing carers from accessing schedules and causing missed care visits.
+**Likelihood 3.** Automated RDS backups run in `eu-west-2` (35-day retention), but there is no BCP, no written DR plan, no planned restore test, and no multi-region failover. Rule 3, "our controls are partial", matches.
+**Impact 4, not 5.** On the Operations scale, 1–3 days of downtime causing missed care visits matches Impact 4 ("1–3 days down; care visits missed"). Impact 5 requires "Over 3 days down, or harm to a service user" (for example, an outage lasting more than three days or causing missed critical medication and clinical harm). **Lesson:** the Impact score must match the exact outage duration and consequence stated in the scenario.
+**Score:** 3 × 4 = 12, High.
+
+### Example 3 · R-13: how evidence changed the score
+**Initial views:** the analyst scored R-13 as L4 × I3 = 12 (High) because service-user names are written to CloudWatch logs today and assumed to expose care identifiers; the CTO (David Lin) disputed this as "Low at most" on the claim that "nobody reads CloudWatch."
+**What the evidence showed:** Leo Park confirmed on 3 Dec that engineers check CloudWatch logs "most days" during bug hunts (typically seeing a few dozen lines with names), disproving the claim that nobody reads them, but also confirmed that log lines contain only a name and visit time (no medication, care notes, or health details) and are accessible only to 9 MFA-protected engineering and security staff.
+**Re-score:** Likelihood stays at **4** ("Known weakness, active threat, or a near miss here") because engineers read the logs most days and see plaintext names. Impact drops from 3 to **2** ("Under 100 non-sensitive records" / "Internal only") because no health data is logged and access is limited to 9 authorised internal staff.
+**Score:** 4 × 2 = 8, Medium (agreed by CTO on 5 Dec).
