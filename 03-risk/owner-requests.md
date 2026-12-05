@@ -30,6 +30,19 @@ Please include R-11 and R-13 in your reply by **Thu 3 Dec**.
 
 **Reply:** Wed 2 Dec · Agreed R-01, R-04, R-05, R-06, R-08, and R-11. Disputed R-13 score ("the log-lines-with-names risk is Low at most. Nobody reads CloudWatch. I'll own it if it's scored sensibly.").
 
+### Reply on R-13 · Thu 3 Dec 2026
+Hi David,
+
+Thank you for confirming ownership of R-01, R-04, R-05, R-06, R-08, and R-11.
+
+On R-13, Leo confirmed engineers check CloudWatch logs "most days", keeping Likelihood at 4, while log lines hold only names and visit times (no health data) for 9 MFA-protected staff, lowering Impact to 2.
+
+Revised score: **L4 × I2 = 8 (Medium)**.
+
+Will you agree to own R-13 at Medium (8)? If we still disagree, Priya will decide per our methodology.
+
+**Reply:** (pending)
+
 ---
 
 ## To: Grace Whitfield (Head of Legal and DPO) · Tue 1 Dec 2026
@@ -105,4 +118,4 @@ Hi Leo,
 
 Quick factual check for R-13: roughly how many people can read the CarePath CloudWatch log groups, and how often do engineers look at those logs when troubleshooting?
 
-**Reply:** (pending)
+**Reply:** Thu 3 Dec · Confirmed 9 people (8 engineers and Tom) can read the logs, all signing in via IAM Identity Center with MFA and no one outside engineering having access; engineers check CloudWatch "most days" when debugging agency issues (typically seeing a few dozen lines with names); lines contain only a name and visit time (e.g. `visit 48213 checked in: <name>, 09:14`) with no medication, care notes, or health details; logs are retained for 1 year.
