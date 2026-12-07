@@ -16,7 +16,7 @@ Scope: the lab AWS account only. Leo confirmed (23 Nov) that the lab doesn't mat
 *(Additional observation from console review: GuardDuty shows "Try GuardDuty for free" / "Get started" in `Europe (London)`, indicating GuardDuty is not enabled in the lab account.)*
 
 ## Follow-up on pending lab checks
-- L5 and L7 → complete click-throughs in EC2 (volume details and AMI creation date) by Fri 27 Nov 2026 (Junior GRC Analyst).
+- **Junior GRC Analyst · by Sat 12 Dec 2026 (rescheduled 7 Dec):** Complete remaining AWS lab checks L5 (EBS volume encryption check) and L7 (AMI creation date) and attach evidence to `evidence/`.
 
 ## What this means for production
 - L1 to L3 → ask Leo for the IAM Identity Center MFA settings page and the IAM Users list for production (user names, MFA and key age only; no IDs). Leo has already mentioned one key over a year old (ci-deploy).
