@@ -1,4 +1,4 @@
-Decision: Approve with conditions. Every High finding has a pre-data condition, and residual risk is 8 (Medium), within appetite. Subject to approval by Priya Raman.
+Decision: Approve with conditions, subject to Priya Raman's approval.
 
 Because our agency agreements require 30 days' prior notice before adding a new sub-processor, the earliest data can flow is Mon 11 Jan 2027 if notices go out on Fri 11 Dec and no agency objects.
 
