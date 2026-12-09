@@ -1,4 +1,4 @@
-Decision: Approve with conditions
+Decision: Approve with conditions. Every High finding has a pre-data condition, and residual risk is 8 (Medium), within appetite. Subject to approval by Priya Raman.
 
 # Vendor security assessment · Rotamind · GRC-007
 Prepared by: Junior GRC Analyst · Date: Mon 7 Dec 2026 (updated Wed 9 Dec 2026)
@@ -6,8 +6,6 @@ Requested by: Marcus Hale (Head of Customer Success). Service: AI carer-rota opt
 Access, how data moves: a nightly export from CarePath to Rotamind on Google Cloud (London). Route explanations are generated through a US-based AI model API.
 Tier: Tier 1 (confirmed by Priya Raman on 7 Dec under A2), because the nightly export involves Restricted location/care-related data across five agencies and supports carer scheduling (reassessment cadence: Annual).
 Evidence received: Rotamind's questionnaire answers (Mon 7 Dec) and follow-up details via Marcus Hale (Mon 7 Dec) only. No certificate, no policies, no pen test report.
-
-Decision rationale: Recommend **Approve with conditions**, subject to approval by Priya Raman (Head of Security and Compliance) under methodology v1.0 §9 (as residual risk scores 6, Medium), because all High findings can be addressed before data flows and bring residual risk within appetite (9 or below).
 
 ## Data in scope
 | Data item | Whose data | Classification | Why | Does Rotamind need it in this form? |
@@ -41,18 +39,18 @@ Records in scope: about 1,900 service users and 620 carers (Marcus, 7 Dec) — 2
 ## Residual risk
 **Risk statement (`R-14`):** Because a proposed 3-month pilot with Rotamind would send nightly exports of Restricted care schedules, postcodes, and GPS check-in history across five agencies (about 1,900 service users and 620 carers) to Google Cloud and a US AI model API without confirmed cloud access controls, a lawful restricted UK-to-US transfer mechanism, a binding ban on AI model training, raw GPS data minimisation/DPIA coverage, or 30-day agency sub-processor notices, unauthorised disclosure or unlawful processing of Restricted data could occur, leading to UK GDPR/ICO enforcement, agency contract objections or disputes, and loss of customer trust.
 
-Inherent: 4 × 4 = 16, Critical · Residual: 2 × 3 = 6, Medium
+Inherent: 4 × 4 = 16, Critical · Residual: 2 × 4 = 8, Medium
 - **Inherent reasoning:** Likelihood is **4** ("Known weakness, active threat, or a near miss here") because Rotamind's own sample contradicted its "no personal data is sent" claim, it is a 14-person seed-funded start-up with Cyber Essentials (not Plus) and no prior pen test, and no 30-day agency notices or DPIA are in place; Impact is **4** on the Data scale ("1,000–10,000 records, or health data of 10–100 people") and Regulatory scale ("ICO inquiry or warning; contract dispute or formal notice") across 2,520 people's Restricted location/schedule data (1,900 service users and 620 carers).
-- **Residual reasoning:** Once all conditions are met, Likelihood drops to **2** ("Seen in the sector; our controls are mostly in place") because raw GPS history is excluded, model training is barred by contract, the US transfer has a confirmed lawful mechanism, cloud MFA/access and 24-hour breach notice are verified, and 30-day agency notices clear without objection; Impact drops to **3** ("100–1,000 records, or health data of under 10 people" / "Customer complaint or contract warning") because data is minimised to necessary scheduling fields under contractual/UK GDPR safeguards, giving a score of **6 (Medium)**—within appetite (`9 or below`) and approvable by Priya Raman under §9.
+- **Residual reasoning:** Likelihood drops to **2** ("Seen in the sector; our controls are mostly in place") once raw GPS history is excluded, model training is barred by contract, the US transfer has a confirmed lawful mechanism, cloud MFA/access and 24-hour breach notice are verified, and 30-day agency notices clear without objection; Impact stays at **4** ("1,000–10,000 records, or health data of 10–100 people") because the pilot still covers 2,520 people's schedules and postcodes even when GPS history is removed, giving a score of **8 (Medium)**—within appetite (`9 or below`) and approvable by Priya Raman under §9.
 
 ## Conditions
 | Condition | Owner | Due | Contract clause needed? |
 | --- | --- | --- | --- |
 | Confirm who has access to the Google Cloud project holding pilot data and that MFA/SSO is enforced on it (with screenshot/config confirmation) | Marcus Hale (via Rotamind) | Fri 11 Dec 2026 (proposed) | No |
 | Confirm the US AI model provider's name, UK–US Data Bridge certification or IDTA + TRA, and what data Intercom support chat can access | Marcus Hale (via Rotamind) | Fri 11 Dec 2026 (proposed) | No |
-| Execute contract terms requiring breach notification within 24 hours of becoming aware, an explicit ban on AI model training on Northbridge data, data deletion within 30 days of pilot end with written confirmation, and lawful UK–US transfer clauses | Grace Whitfield | Mon 11 Jan 2027 (proposed) | Yes |
+| Execute contract terms requiring breach notification within 24 hours of becoming aware, an explicit ban on AI model training on Northbridge data, data deletion within 30 days of pilot end with written confirmation, and lawful UK–US transfer clauses | Grace Whitfield | Mon 4 Jan 2027 (proposed) | Yes |
 | Issue 30-day sub-processor notices to all five pilot agencies under UK GDPR Article 28 / agency contracts and confirm no objections before data flows | Grace Whitfield | Fri 11 Dec 2026 (proposed) | No |
-| Remove raw GPS check-in history from the nightly CarePath export (use district-level average travel times if needed, and confirm postcode minimisation) | Leo Park | Fri 11 Jan 2027 (proposed) | No |
+| Remove raw GPS check-in history from the nightly CarePath export (use district-level average travel times if needed, and confirm postcode minimisation) | Leo Park | Mon 4 Jan 2027 (proposed) | No |
 | Complete Rotamind's Q1 2027 penetration test and remediate any critical/high findings by a set pilot date | Marcus Hale (via Rotamind) | 31 Mar 2027 (proposed) | No |
 
 Earliest data flow: Mon 11 Jan 2027, if all pre-data conditions are met.
