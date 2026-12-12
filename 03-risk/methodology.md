@@ -48,6 +48,8 @@ This methodology establishes consistent, repeatable rules for identifying, scori
 | 5–9 | Medium | Treatment plan within 90 days |
 | 1–4 | Low | Monitor; review yearly |
 
+The CEO-notice rule applies to risks in live operation. Risks scored for a proposed activity (such as a new supplier) are reported through its decision record until it goes live. *(added 9 Dec 2026, Priya Raman)*
+
 ## 7. Risk appetite
 Low appetite for any risk to the confidentiality of care data or to service availability that could cause missed care. Target residual score for those risks: 9 or below. Moderate appetite for commercial and delivery risk.
 

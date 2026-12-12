@@ -1,0 +1,5 @@
+- Completed GRC-007 supplier assessment for Rotamind (`Approve with conditions`, approved by Priya Raman on 9 Dec; residual `2 × 4 = 8, Medium`, `R-14` owned by Marcus Hale).
+- Aligned `04-vendors/vendor-inventory.csv` (14 columns) with `asset-inventory.csv`, Priya's reassessment cadence, and `R-14` in the risk register.
+- Flagged 30-day agency notice window pushing earliest data flow to Mon 11 Jan 2027 and added Grace's DPIA condition (due 18 Dec) plus methodology §6 CEO-notice rule.
+- Fixed GRC-005 ticket L5/L7 descriptions; next up is GRC-008 (AI note-taker policy exception) and the Month-2 report before leave.
+- Checklist verified and CSV check (`14` rows, `26` cells each) confirmed before closing GRC-007.

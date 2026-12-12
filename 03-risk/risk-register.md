@@ -19,4 +19,4 @@ Prepared by: Junior GRC Analyst · Date: Sat 5 Dec 2026 · Method: [methodology.
 | 11 | R-05 | Unencrypted internal HTTP traffic between load balancer and application containers | CTO (David Lin) | 2 × 4 = 8 | Medium | Mitigate | 4 Low | Not yet agreed |
 | 12 | R-11 | Engineers with production access do not undergo pre-employment DBS checks | CTO (David Lin) | 2 × 4 = 8 | Medium | Mitigate | 4 Low | Not yet agreed |
 | 13 | R-13 | Service-user names written into CarePath CloudWatch application logs | CTO (David Lin) | 4 × 2 = 8 | Medium | Mitigate | 2 Low | 31 Mar 2027 |
-| 1 | R-14 | Proposed AI rota pilot (Rotamind) data transfer, AI model, and agency notice gaps | Head of Customer Success (Marcus Hale) | 4 × 4 = 16 | Critical | Mitigate | 8 Medium | 11 Jan 2027 |
+| 1 | R-14 | Proposed AI rota pilot (Rotamind) data transfer, AI model, and agency notice gaps | Head of Customer Success (Marcus Hale) · Agreed 2026-12-09 | 4 × 4 = 16 | Critical | Mitigate | 8 Medium | 11 Jan 2027 |

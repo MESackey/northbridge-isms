@@ -1,4 +1,5 @@
 Decision: Approve with conditions. Every High finding has a pre-data condition, and residual risk is 8 (Medium), within appetite. Subject to approval by Priya Raman.
+Approved by Priya Raman, Wed 9 Dec 2026.
 
 # Vendor security assessment · Rotamind · GRC-007
 Prepared by: Junior GRC Analyst · Date: Mon 7 Dec 2026 (updated Wed 9 Dec 2026)
@@ -49,7 +50,8 @@ Inherent: 4 × 4 = 16, Critical · Residual: 2 × 4 = 8, Medium
 | Confirm who has access to the Google Cloud project holding pilot data and that MFA/SSO is enforced on it (with screenshot/config confirmation) | Marcus Hale (via Rotamind) | Fri 11 Dec 2026 (proposed) | No |
 | Confirm the US AI model provider's name, UK–US Data Bridge certification or IDTA + TRA, and what data Intercom support chat can access | Marcus Hale (via Rotamind) | Fri 11 Dec 2026 (proposed) | No |
 | Execute contract terms requiring breach notification within 24 hours of becoming aware, an explicit ban on AI model training on Northbridge data, data deletion within 30 days of pilot end with written confirmation, and lawful UK–US transfer clauses | Grace Whitfield | Mon 4 Jan 2027 (proposed) | Yes |
-| Issue 30-day sub-processor notices to all five pilot agencies under UK GDPR Article 28 / agency contracts and confirm no objections before data flows | Grace Whitfield | Fri 11 Dec 2026 (proposed) | No |
+| Issue 30-day sub-processor notices to all five pilot agencies under UK GDPR Article 28 / agency contracts and confirm no objections before data flows | Grace Whitfield | Fri 11 Dec 2026 | No |
+| Short DPIA for the Rotamind pilot (AI processing of vulnerable people's addresses and visit times) | Grace Whitfield | Fri 18 Dec 2026 | No |
 | Remove raw GPS check-in history from the nightly CarePath export (use district-level average travel times if needed, and confirm postcode minimisation) | Leo Park | Mon 4 Jan 2027 (proposed) | No |
 | Complete Rotamind's Q1 2027 penetration test and remediate any critical/high findings by a set pilot date | Marcus Hale (via Rotamind) | 31 Mar 2027 (proposed) | No |
 
