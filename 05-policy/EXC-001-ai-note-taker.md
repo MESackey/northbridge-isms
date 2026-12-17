@@ -26,4 +26,5 @@ Decline the NoteNest free-tier exception request. Microsoft Teams is already app
 "Before we start, please note that Microsoft Teams is transcribing this call—you'll see a banner on screen—and the recording and transcript stay in our UK Microsoft 365 environment and are automatically deleted after 60 days."
 
 ## Link to the register
-Update `R-09` (unapproved AI tools) in `03-risk/risk-register.csv` and `03-risk/risk-register.md` on Saturday to reflect this NoteNest exception request alongside existing unapproved AI tool usage.
+Update `R-09` (unapproved AI tools) in `03-risk/risk-register.csv` and `03-risk/risk-register.md` on Saturday to reflect this NoteNest exception request alongside existing unapproved AI tool usage. 
+Review date: 2027-01-15 — chosen to coincide with the January 2027 assessment for a paid AI note-taker requested by Sofia Brennan so we verify that the NoteNest decline has held and no unapproved tool usage or free-account retention continues into the new assessment cycle. 
