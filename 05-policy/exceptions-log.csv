@@ -1,2 +1,18 @@
 ID,Date requested,Requester,Policy and clause,Request,Business reason,L,I,Score,Rating,Decision,Approver,Compensating controls,Conditions,Expiry,Review date
 EXC-001,2026-12-14,Sofia Brennan,Sales Director (3 account managers),Acceptable Use Policy v2.1 §4.2,NoteNest free tier for customer/renewal calls,Restricted,N/A (declined),5 x 4 = 20,Critical,Priya Raman,Declined,Closed (declined),N/A (declined),"Use approved Microsoft Teams transcription (UK M365 data centres, 60-day auto-expiry, participant banner); open with 60-day/banner notice; route any paid AI summary tool through formal supplier assessment like GRC-007; check free NoteNest account deletion by Fri 18 Dec 2026.",2027-01-15
+Exception ID = EXC-001
+Date = 2026-12-14
+EXC-001,2026-12-14,"Sofia Brennan (Sales Director)",Acceptable Use Policy v2.1 §4.2,"NoteNest free tier for 3 account managers' customer and renewal calls","Saves account managers hours a week on call notes",5,4,20,Critical,Declined,"Priya Raman (17 Dec 2026)","N/A (declined)","Use approved Microsoft Teams transcription (UK M365 data centres, 60-day auto-expiry, participant banner) with spoken notice at call start; any paid AI summary tool goes through supplier assessment; confirm free NoteNest account deleted by Fri 18 Dec 2026.","N/A (declined)",2027-01-15
+Policy and clause = Acceptable Use Policy v2.1 §4.2
+Scope = NoteNest free tier for 3 account managers' customer and renewal calls
+Business reason = Saves account managers hours a week on call notes
+L = 5
+I = 4
+Score = 20
+Rating = Critical
+Decision = Declined
+Approver = Priya Raman (17 Dec 2026)
+Conditions = N/A (declined)
+Compensating controls = Use approved Microsoft Teams transcription (UK M365 data centres, 60-day auto-expiry, participant banner) with spoken notice at call start; any paid AI summary tool goes through supplier assessment; confirm free NoteNest account deleted by Fri 18 Dec 2026.
+Expiry = N/A (declined)
+Review date = 2027-01-15
