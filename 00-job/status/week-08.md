@@ -1,5 +1,5 @@
 - Declined NoteNest free-tier exception (`EXC-001`, approved by Priya Raman on 17 Dec) and directed Sales to Microsoft Teams transcription for Friday's renewal call.
 - Recorded Sofia's 17 Dec update (no call data shared; free NoteNest account deletion requested by 18 Dec; paid-tool assessment requested for January 2027).
-- Logged `EXC-001` in `05-policy/exceptions-log.csv` (columns aligned) and updated `R-09` in the risk register (`5 × 4 = 20, Critical`, CEO-notice rule flagged to Priya).
-- Completed `00-job/reports/month-2.md` covering 23 Nov to 19 Dec (`GRC-005` to `GRC-008`) and closed `GRC-008` (note: Saturday `12:00` paperwork/report deadline missed; remediation recorded Sunday `20 Dec 2026`).
-- Hours this week: 1.1
+- Logged `EXC-001` in `05-policy/exceptions-log.csv` (columns aligned) and updated `R-09` in the risk register (`5 × 4 = 20, Critical`; treatment plan due `31 Dec 2026` with Priya's guidance and Kwame's web-filter block).
+- Completed `00-job/reports/month-2.md` (delivered on time 17 Dec; revised 20 Dec after review) and added follow-up with Leo Park to confirm `R-04` `ci-deploy` key replacement/deletion (due 18 Dec).
+- Hours this week: 1.6

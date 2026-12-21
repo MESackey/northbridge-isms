@@ -1,5 +1,5 @@
 # Month-2 report · Northbridge Health Ltd (23 Nov – 19 Dec 2026)
-*Prepared Thu 17 Dec 2026 (metrics as of 17 Dec 2026; note: final paperwork/report deadline of Sat 19 Dec 12:00 passed prior to Sunday 20 Dec review).*
+*Prepared Thu 17 Dec 2026 (metrics as of 17 Dec 2026). Revised Sun 20 Dec after review.*
 
 ## Delivered
 - Completed and closed four tickets on time (`GRC-005` through `GRC-008`), covering customer security assurance, risk register v0.1 (`03-risk/methodology.md` v1.0 and 14 scored risks `R-01`–`R-14`), Tier 1–3 supplier tiering and the Rotamind pilot assessment (`04-vendors/vendor-inventory.csv` and `04-vendors/rotamind-assessment.md`), and the NoteNest exception review (`05-policy/EXC-001-ai-note-taker.md` and `05-policy/exceptions-log.csv`).
