@@ -1,0 +1,2 @@
+- Corrected `R-09` agreed date in `03-risk/risk-register.csv` to `Agreed 2026-12-01` (matching `owner-requests.md`) and moved the `R-09` title into `TITLES` in `tools/register_table.py` so `03-risk/risk-register.md` regenerates cleanly without hand-edits.
+- Hours this week: 0.3

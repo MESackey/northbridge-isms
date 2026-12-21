@@ -5,7 +5,7 @@ Prepared by: Junior GRC Analyst · Updated: Sun 20 Dec 2026 · Method: [methodol
 
 | # | ID | Risk | Owner | Inherent | Rating | Treatment | Residual | Action due |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | R-09 | Unapproved AI tools (including free ChatGPT and NoteNest free-tier request/sign-up, `EXC-001`) | Head of Security and Compliance (Priya Raman) · Agreed 2026-12-04 | 5 × 4 = 20 | Critical | Mitigate | 8 Medium | 31 Dec 2026 |
+| 1 | R-09 | Unapproved AI tools (including free ChatGPT and NoteNest free-tier request/sign-up, EXC-001) | Head of Security and Compliance (Priya Raman) | 5 × 4 = 20 | Critical | Mitigate | 8 Medium | 31 Dec 2026 |
 | 2 | R-14 | Proposed AI rota pilot (Rotamind) data transfer, AI model, and agency notice gaps | Head of Customer Success (Marcus Hale) | 4 × 4 = 16 | Critical | Mitigate | 8 Medium | 11 Jan 2027 |
 | 3 | R-01 | Unencrypted CarePath production database and backups | CTO (David Lin) | 3 × 5 = 15 | Critical | Mitigate | 5 Medium | 31 Dec 2026 |
 | 4 | R-04 | Unrotated 412-day `ci-deploy` static IAM key | CTO (David Lin) | 3 × 5 = 15 | Critical | Mitigate | 5 Medium | 18 Dec 2026 |

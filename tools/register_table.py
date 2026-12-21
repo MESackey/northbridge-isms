@@ -14,7 +14,7 @@ TITLES = {
     "R-06": "No business continuity or written DR plan, no restore test, and single-region hosting",
     "R-07": "Overdue annual penetration test and 3 open medium findings from Feb 2025",
     "R-08": "Slow remediation of critical/high container vulnerabilities and no formal patch SLA",
-    "R-09": "Unapproved AI tools (free ChatGPT use; NoteNest request and sign-up, EXC-001)",
+    "R-09": "Unapproved AI tools (including free ChatGPT and NoteNest free-tier request/sign-up, EXC-001)",
     "R-10": "CloudTrail S3 data events, log validation, alerting, and GuardDuty disabled in production",
     "R-11": "Engineers with production access do not undergo pre-employment DBS checks",
     "R-12": "Informal leaver access revocation outside Microsoft 365 with no checklist or log",
