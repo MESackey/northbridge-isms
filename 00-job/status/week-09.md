@@ -2,4 +2,4 @@
 - Delivered and closed `GRC-009` on time with `06-audit/phishing-2026-12.md`: 6.5% credential-entry rate (6/92), 18.5% click rate (17/92), 9.8% report rate (9/92), and 47-minute median time to first report.
 - Applied Tom's `<10` headcount grouping rule (Finance's 1 entry grouped under "Other teams", 33 staff) and noted M365 MFA as a safety net with blame-free wording throughout.
 - Proposed three Q1 2027 awareness actions (owners: Tom and Kwame) and measurable targets for the week of Mon 15 Mar 2027, evidencing ISO 27001 A.6.3 and NIST CSF 2.0 PR.AT-01.
-- Hours this week: <total-week-9-hours>
+- Hours this week: 9.2 
