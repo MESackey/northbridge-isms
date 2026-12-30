@@ -20,14 +20,21 @@ All times UK (GMT). Facts only: what happened, when, and the source.
 | 2026-12-30 08:39 | **Marcus Hale** confirmed some affected service users are funded by **Eastmere County Council** (activating Eastmere's 24-hour notification requirement, deadline **Wed 30 Dec 2026 19:00** from Tue 29 Dec 19:00 awareness). | Marcus Hale |
 | 2026-12-30 08:39 | **Priya Raman** (phone call, logged by Junior GRC Analyst): with Grace on leave, Priya will sign off notifications herself; instructed to try Grace's mobile once without waiting for her, and to send Priya the agency notice first, then the Eastmere notice. | Priya Raman (phone call) |
 | 2026-12-30 08:41 | Requested **30-day exported window counts** from **Tom Adeyemi** (messages, distinct service users, and medication-template messages/service users, broken down per agency) to replace the 90-day / 210,000-message estimate. | Junior GRC Analyst → Tom Adeyemi |
+| 2026-12-30 08:54 | Coordinator on a short break; no actions pending in the next few minutes (stopwatch paused at 1:14). | Junior GRC Analyst |
+| 2026-12-30 10:05 | **Tom Adeyemi** reported exported 30-day window counts: **12 agencies affected**, ~71,400 messages, ~6,900 distinct service users; medication template ~9,800 messages to ~1,090 service users across 3 agencies (Brightwell Care 520, Harbourside Home Care 380, Meadowview Care 190); Eastmere-funded service users ~1,310 of 6,900 (including 240 in medication template). Per-agency files can be produced within the hour. | Tom Adeyemi |
+| 2026-12-30 10:05 | **Local journalist** sent a LinkedIn message to Northbridge asking for comment on `"scam texts to elderly people in Eastmere"`. | Local journalist (LinkedIn) |
+| 2026-12-30 10:05 | **Amara Mensah (CEO)** asked: `"What do I say?"` | Amara Mensah |
+| 2026-12-30 10:08 | Drafted holding statement (`notifications/holding-statement.md`, 70 words) for Amara Mensah's approval (Decision #5). | Junior GRC Analyst → Amara Mensah |
+| 2026-12-30 10:08 | Updated `notifications/agency-notice.md` with 30-day figures, removed internal names/filenames, updated key-rotation wording, and **sent to Priya Raman for sign-off**. | Junior GRC Analyst → Priya Raman |
 
 ## Open actions
 | Action | Owner | Due |
 | --- | --- | --- |
-| Count messages, distinct service users, and medication-template messages and service users in the exported **30-day window**, per agency | Tom Adeyemi | Wed 30 Dec 2026 09:30 |
+| Produce per-agency 30-day export breakdown files for all 12 affected agencies | Tom Adeyemi | Wed 30 Dec 2026 11:05 (within the hour) |
 | Replace the medication template (`"Time for your 8pm insulin"`) with generic visit-reminder text (no health/medication details) | Tom Adeyemi (with Leo Park) | Wed 30 Dec 2026 before 19:00 (prior to 8pm reminders) |
-| Try Grace Whitfield's mobile once (do not wait for reply) | Junior GRC Analyst / Priya Raman | Wed 30 Dec 2026 09:00 |
+| Approve and issue holding statement (`notifications/holding-statement.md`) to local journalist | Amara Mensah (CEO) | Wed 30 Dec 2026 (urgent) |
+| Sign off formal agency notice (`notifications/agency-notice.md`), then Eastmere notice (`24h` clock expires `19:00` today) | Priya Raman (acting for Grace Whitfield) | Wed 30 Dec 2026 (well before 19:00) |
 | Send the agency heads-up (`notifications/agency-heads-up.md`) to **all** agencies using SignalPost visit reminders | Marcus Hale | Wed 30 Dec 2026 09:00 |
 | Reply to Brightwell Care's manager confirming the text is not from Northbridge, sharing the family warning wording, and noting a formal update will follow | Marcus Hale | Wed 30 Dec 2026 09:00 |
-| Sign off formal agency notice (`notifications/agency-notice.md`), then Eastmere notice (`24h` clock expires `19:00` today) | Priya Raman (acting for Grace Whitfield) | Wed 30 Dec 2026 (well before 19:00) |
-| Hold API key rotation while visit reminders run; prepare to rotate once SignalPost confirms support-account compromise is eradicated | Leo Park | Wed 30 Dec 2026 |
+| Try Grace Whitfield's mobile once (do not wait for reply) | Junior GRC Analyst / Priya Raman | Wed 30 Dec 2026 09:00 |
+| Hold API key rotation while visit reminders run; schedule rotation once SignalPost confirms support-account compromise is eradicated | Leo Park | Wed 30 Dec 2026 |
