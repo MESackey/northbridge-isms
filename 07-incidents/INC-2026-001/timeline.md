@@ -13,11 +13,15 @@ All times UK (GMT). Facts only: what happened, when, and the source.
 | 2026-12-30 08:16 | **Leo Park** reported he is holding off on rotating the SignalPost API key until a formal decision is made, noting there is a trade-off. | Leo Park |
 | 2026-12-30 08:16 | **Priya Raman** (on train, patchy signal) instructed Junior GRC Analyst to coordinate, make routine calls, phone her for anything needing Incident Lead sign-off, and log everything. | Priya Raman |
 | 2026-12-30 08:21 | **Severity re-assessed: P1 / Critical (potential Special Category health data breach at scale).** Messages containing `"Time for your 8pm insulin"` alongside a first name and mobile number reveal medical/health conditions (**Special Category Data** under UK GDPR Article 9 / Restricted data) for **~1,140 service users across 3 agencies**, within a total exposed message log of **~210,000 messages** (90 days). | Junior GRC Analyst |
+| 2026-12-30 08:23 | **Marcus Hale** reported a call from Brightwell Care's manager: a family member received a scam text reading `"Brightwell Care: your mum's visit is cancelled, pay £45 to rebook"` with a link, and Brightwell asked whether it came from Northbridge. | Marcus Hale (via Brightwell Care manager) |
+| 2026-12-30 08:25 | **Assessment:** likely misuse of SignalPost data (scam text to a Brightwell family naming the right agency). Harm is occurring, not just possible. | Junior GRC Analyst |
 
 ## Open actions
 | Action | Owner | Due |
 | --- | --- | --- |
 | Confirm whether Northbridge's SignalPost account was accessed during the 21–26 Dec incident | SignalPost Security | Urgent — Wed 30 Dec 2026 |
+| Replace the medication template (`"Time for your 8pm insulin"`) with generic visit-reminder text (no health/medication details) | Tom Adeyemi (with Leo Park) | Wed 30 Dec 2026 before 19:00 (prior to 8pm reminders) |
 | Hold API key rotation (do not rotate while visit reminders run); clarify technical trade-off and prepare to rotate once SignalPost confirms support-account compromise is eradicated | Leo Park | Wed 30 Dec 2026 |
-| Assess disabling/redacting the medication template (`"Time for your 8pm insulin"`) to generic visit-reminder text without interrupting reminders | Leo Park / Tom Adeyemi | Wed 30 Dec 2026 |
+| Send the agency heads-up (`notifications/agency-heads-up.md`) to **all** agencies using SignalPost visit reminders | Marcus Hale | Wed 30 Dec 2026 09:00 |
+| Reply to Brightwell Care's manager confirming the text is not from Northbridge, sharing the family warning wording, and noting a formal update will follow once facts are confirmed | Marcus Hale | Wed 30 Dec 2026 09:00 |
 | Confirm Eastmere 24-hour notification decision (`2026-12-30 19:00` deadline from Tue 29 Dec 19:00 awareness) and ICO/agency notification position | Grace (with Priya Raman) | Wed 30 Dec 2026 (well before 19:00) |
