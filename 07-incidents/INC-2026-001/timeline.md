@@ -26,15 +26,18 @@ All times UK (GMT). Facts only: what happened, when, and the source.
 | 2026-12-30 10:05 | **Amara Mensah (CEO)** asked: `"What do I say?"` | Amara Mensah |
 | 2026-12-30 10:08 | Drafted holding statement (`notifications/holding-statement.md`, 70 words) for Amara Mensah's approval (Decision #5). | Junior GRC Analyst → Amara Mensah |
 | 2026-12-30 10:08 | Updated `notifications/agency-notice.md` with 30-day figures, removed internal names/filenames, updated key-rotation wording, and **sent to Priya Raman for sign-off**. | Junior GRC Analyst → Priya Raman |
+| 2026-12-30 10:22 | **Priya Raman** approved `notifications/agency-notice.md` and instructed Marcus Hale to send it immediately to all 12 agencies without holding for Tom's per-agency files (to follow within the hour). | Priya Raman |
+| 2026-12-30 10:22 | **Amara Mensah (CEO)** approved `notifications/holding-statement.md` with two edits: replace invented press address with `"Media enquiries: please contact us through the Northbridge website."` and clarify Northbridge wording; Amara will send it to the journalist herself. | Amara Mensah |
+| 2026-12-30 10:22 | **Leo Park** reported SignalPost API key rotation takes 10 minutes but stops reminders for ~1 hour while servers pick up the new key: morning batch until 12:00 (~1,800 reminders); quietest hour **14:00–15:00 (~120 reminders)**; evening batch 21:00–22:00 (~2,300 reminders). | Leo Park |
+| 2026-12-30 10:25 | **Formal notice sent by Marcus Hale to all 12 agencies** (Priya's sign-off 10:22); per-agency figures to follow. | Marcus Hale |
+| 2026-12-30 10:25 | Drafted `notifications/eastmere-notice.md` for Priya Raman's sign-off (Eastmere 24-hour clock expires **Wed 30 Dec 2026 19:00**). | Junior GRC Analyst → Priya Raman |
 
 ## Open actions
 | Action | Owner | Due |
 | --- | --- | --- |
 | Produce per-agency 30-day export breakdown files for all 12 affected agencies | Tom Adeyemi | Wed 30 Dec 2026 11:05 (within the hour) |
-| Replace the medication template (`"Time for your 8pm insulin"`) with generic visit-reminder text (no health/medication details) | Tom Adeyemi (with Leo Park) | Wed 30 Dec 2026 before 19:00 (prior to 8pm reminders) |
-| Approve and issue holding statement (`notifications/holding-statement.md`) to local journalist | Amara Mensah (CEO) | Wed 30 Dec 2026 (urgent) |
-| Sign off formal agency notice (`notifications/agency-notice.md`), then Eastmere notice (`24h` clock expires `19:00` today) | Priya Raman (acting for Grace Whitfield) | Wed 30 Dec 2026 (well before 19:00) |
-| Send the agency heads-up (`notifications/agency-heads-up.md`) to **all** agencies using SignalPost visit reminders | Marcus Hale | Wed 30 Dec 2026 09:00 |
-| Reply to Brightwell Care's manager confirming the text is not from Northbridge, sharing the family warning wording, and noting a formal update will follow | Marcus Hale | Wed 30 Dec 2026 09:00 |
-| Try Grace Whitfield's mobile once (do not wait for reply) | Junior GRC Analyst / Priya Raman | Wed 30 Dec 2026 09:00 |
-| Hold API key rotation while visit reminders run; schedule rotation once SignalPost confirms support-account compromise is eradicated | Leo Park | Wed 30 Dec 2026 |
+| Replace the medication template (`"Time for your 8pm insulin"`) with generic visit-reminder text **before** the 14:00 key rotation | Tom Adeyemi (with Leo Park) | Wed 30 Dec 2026 13:30 |
+| Rotate the SignalPost API key during the quietest window (**14:00–15:00**, ~120 reminders paused) and monitor recovery | Leo Park | Wed 30 Dec 2026 14:00–15:00 |
+| Sign off Eastmere County Council notice (`notifications/eastmere-notice.md`) and send before the 24-hour deadline | Priya Raman (acting for Grace Whitfield) | Wed 30 Dec 2026 (well before 19:00) |
+| Send approved holding statement (`notifications/holding-statement.md`) to local journalist | Amara Mensah (CEO) | Wed 30 Dec 2026 |
+| Try Grace Whitfield's mobile once (do not wait for reply) | Junior GRC Analyst / Priya Raman | Done / no reply expected until 4 Jan |
