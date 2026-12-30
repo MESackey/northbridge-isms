@@ -8,4 +8,16 @@ All times UK (GMT). Facts only: what happened, when, and the source.
 | 2026-12-30 07:40 | Forwarded email opened by Junior GRC Analyst (late start: ~12h 40m after ticket opened; recorded honestly for lessons learned). | Junior GRC Analyst |
 | 2026-12-30 07:42 | Declared suspected incident **INC-2026-001** (possible personal data breach at sub-processor SignalPost, SMS visit-reminder provider). | Junior GRC Analyst |
 | 2026-12-30 07:45 | Notified Incident Lead (**Priya Raman**) per IR Plan v0.3. | Junior GRC Analyst → Priya Raman |
-| 2026-12-30 07:48 | Sent first two detection/analysis questions: (1) Asked **SignalPost Security** (via vendor contact) whether Northbridge's account was affected; (2) Asked **Leo Park** (Technical Lead) what data Northbridge stores/sends in SignalPost and to begin precautionary API key rotation. | Junior GRC Analyst → SignalPost / Leo Park |
+| 2026-12-30 07:48 | Sent first two detection/analysis questions: (1) Asked **SignalPost Security** whether Northbridge's account was affected; (2) Asked **Leo Park** what data Northbridge stores/sends in SignalPost and prematurely requested precautionary API key rotation (subsequently held and logged as Decision #2). | Junior GRC Analyst → SignalPost / Leo Park |
+| 2026-12-30 08:16 | **Tom Adeyemi** reported: SignalPost API key has only ever been used from Northbridge's own servers; account holds ~210,000 messages from the last 90 days (first name, mobile number, agency name, visit time); one agency built a medication template (`"Time for your 8pm insulin"`) used for ~1,140 service users across 3 agencies. | Tom Adeyemi |
+| 2026-12-30 08:16 | **Leo Park** reported he is holding off on rotating the SignalPost API key until a formal decision is made, noting there is a trade-off. | Leo Park |
+| 2026-12-30 08:16 | **Priya Raman** (on train, patchy signal) instructed Junior GRC Analyst to coordinate, make routine calls, phone her for anything needing Incident Lead sign-off, and log everything. | Priya Raman |
+| 2026-12-30 08:21 | **Severity re-assessed: P1 / Critical (potential Special Category health data breach at scale).** Messages containing `"Time for your 8pm insulin"` alongside a first name and mobile number reveal medical/health conditions (**Special Category Data** under UK GDPR Article 9 / Restricted data) for **~1,140 service users across 3 agencies**, within a total exposed message log of **~210,000 messages** (90 days). | Junior GRC Analyst |
+
+## Open actions
+| Action | Owner | Due |
+| --- | --- | --- |
+| Confirm whether Northbridge's SignalPost account was accessed during the 21–26 Dec incident | SignalPost Security | Urgent — Wed 30 Dec 2026 |
+| Hold API key rotation (do not rotate while visit reminders run); clarify technical trade-off and prepare to rotate once SignalPost confirms support-account compromise is eradicated | Leo Park | Wed 30 Dec 2026 |
+| Assess disabling/redacting the medication template (`"Time for your 8pm insulin"`) to generic visit-reminder text without interrupting reminders | Leo Park / Tom Adeyemi | Wed 30 Dec 2026 |
+| Confirm Eastmere 24-hour notification decision (`2026-12-30 19:00` deadline from Tue 29 Dec 19:00 awareness) and ICO/agency notification position | Grace (with Priya Raman) | Wed 30 Dec 2026 (well before 19:00) |
